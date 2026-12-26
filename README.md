@@ -8,6 +8,11 @@ Porto Velho, RO, Brasil
 
 ---
 
+### Projetos
+
+- **[SOC Lab](https://github.com/hjcavalcanti/soc-lab)**: casos de análise de logs em cenários simulados, com linha do tempo, conclusão e recomendações.
+- **[Blue Team Graph](https://github.com/hjcavalcanti/blue-team-graph)**: ferramenta aberta que transforma o gráfico de contribuições do GitHub em uma defesa contra ameaças. Qualquer pessoa pode usar no próprio perfil.
+
 ### Foco atual
 
 | Área | Tópicos |
@@ -20,13 +25,11 @@ Porto Velho, RO, Brasil
 
 Wireshark · Python para automação · MITRE ATT&CK · Splunk · Wazuh
 
-### Projetos
-
-- **[SOC Lab](https://github.com/hjcavalcanti/soc-lab)**: casos de análise de logs em cenários simulados, com linha do tempo, conclusão e recomendações.
-
 ### Atividade
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="pacman/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man percorrendo o gráfico de contribuições" src="pacman/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="blue-team-graph-dark.svg">
+  <img alt="Blue Team Graph" src="blue-team-graph.svg">
 </picture>
+
+<sub>Quer um desses no seu perfil? <a href="https://github.com/hjcavalcanti/blue-team-graph#como-colocar-no-seu-perfil">Veja como colocar</a>.</sub>
