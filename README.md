@@ -1,44 +1,26 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=191970&height=120&section=header"/>
+# Henrique Cavalcanti
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFFFFFsize=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Henrique+Cavalcanti;I'm+30+years+old;I'm+from+Brazil;I+Graduated+systems+Development;Be+Welcome!+:%29)](https://git.io/typing-svg)
+**Cibersegurança | Blue Team e SOC**
 
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=hjcavalcanti&show_icons=true&count_private=true&hide_border=true&title_color=F8F8FF&icon_color=1E90FF&text_color=c9d1d9&bg_color=0d1117" alt="Henrique Cavalcanti github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hjcavalcanti&layout=compact&hide_border=true&title_color=191970text_color=ff91a4&bg_color=0d1117" />
-</div>
+Em transição para a área de segurança da informação, com foco em monitoramento, análise de logs e resposta a incidentes. Este perfil reúne meus laboratórios e registros de investigação.
 
+Porto Velho, RO, Brasil
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.cyclic.app/graph?username=hjcavalcanti&bg_color=000000&color=ffffff&line=7f87f0&point=001eff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+---
 
+### Foco atual
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hjcavalcanti&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
-</p>
+| Área | Tópicos |
+|---|---|
+| **Linux** | Linha de comando, sistema de arquivos, logs de autenticação |
+| **Análise de logs** | Busca e filtragem com `grep`, linha do tempo de eventos, triagem de falsos positivos |
+| **Redes** | TCP/IP, DNS, HTTP e TLS (em estudo) |
 
-<div align="center"> 
-<a href="https://instagram.com/hjcavalcanti" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"</a>
-<a href = "mailto:cmp.1a.henriquedigital2023@gmail.com"> <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- </div>
- 
- ### Main skills:
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-0D1117?style=for-the-badge&logo=CSS3&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![React.js](https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=react&labelColor=0D1117)&nbsp;
-![Php](https://img.shields.io/badge/-php-0D1117?style=for-the-badge&logo=php&logoColor=purple&labelColor=0D1117)&nbsp; 
+### Próximas etapas
 
+Wireshark · Python para automação · MITRE ATT&CK · Splunk · Wazuh
 
-### Studying in this moment:
-![React.js](https://img.shields.io/badge/-React.js-0D1117?style=for-the-badge&logo=react&labelColor=0D1117)&nbsp;
-![Typescript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117&textColor=0D1117)&nbsp;
-![Node.JS](https://img.shields.io/badge/-Node.JS-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117&textColor=0D1117)&nbsp;
+### Projetos
 
-<div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{hjcavalcanti}/count.svg" /></p> 
-<br>
-</div>
-
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=191970&height=120&section=footer"/>
+- **[SOC Lab](https://github.com/hjcavalcanti/soc-lab)**: casos de análise de logs em cenários simulados, com linha do tempo, conclusão e recomendações.
+- **[Contador de metas](https://hjcavalcanti.github.io/meta/)**: aplicação web de página única, com os dados salvos apenas no aparelho do usuário.
