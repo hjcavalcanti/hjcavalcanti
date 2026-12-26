@@ -27,6 +27,6 @@ Wireshark · Python para automação · MITRE ATT&CK · Splunk · Wazuh
 ### Atividade
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
-  <img alt="Gráfico 3D de contribuições no GitHub" src="profile-3d-contrib/profile-green-animate.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="pacman/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man percorrendo o gráfico de contribuições" src="pacman/pacman-contribution-graph.svg">
 </picture>
