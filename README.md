@@ -23,4 +23,3 @@ Wireshark · Python para automação · MITRE ATT&CK · Splunk · Wazuh
 ### Projetos
 
 - **[SOC Lab](https://github.com/hjcavalcanti/soc-lab)**: casos de análise de logs em cenários simulados, com linha do tempo, conclusão e recomendações.
-- **[Contador de metas](https://hjcavalcanti.github.io/meta/)**: aplicação web de página única, com os dados salvos apenas no aparelho do usuário.
